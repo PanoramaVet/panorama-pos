@@ -1,2 +1,2 @@
 # panorama-pos
-pos
+pos primera version
